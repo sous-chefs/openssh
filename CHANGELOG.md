@@ -5,6 +5,13 @@ This file is used to list changes made in each version of the openssh cookbook.
 Standardise files with files in sous-chefs/repo-management
 Standardise files with files in sous-chefs/repo-management
 
+## [3.1.1](https://github.com/sous-chefs/openssh/compare/v3.1.0...v3.1.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([1814c20](https://github.com/sous-chefs/openssh/commit/1814c20182c7b2850b3ca81b2d1adeca84104c3e))
+
 ## [3.1.0](https://github.com/sous-chefs/openssh/compare/v3.0.1...v3.1.0) (2026-09-26)
 
 
